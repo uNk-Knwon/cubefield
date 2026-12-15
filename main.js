@@ -508,13 +508,13 @@ document.addEventListener('keydown', (e) => {
   } else {
     // key input event
     var key = e.keyCode ? e.keyCode : e.which;
-    if (key == 37 ) {
+    if (key == 37 || key == 65) { // left arrow or (a)
       leftArrow = true;
-    } else if ( key == 39 ) {
+    } else if ( key == 39 || key == 68 ) { // right arrow or (d)
        rightArrow = true;
     } else if ( key == 80 ) { // (p)ause
        pauseGameScreen();
-    } else if (key == 38) {
+    } else if (key == 38 || key == 87) { // up arrow or (w)
       upArrow = true;
     }
   }
@@ -529,11 +529,11 @@ document.addEventListener('keyup', (e) => {
     upArrow = false;
   } else {
     var key = e.keyCode ? e.keyCode : e.which;
-    if (key == 37) {
+    if (key == 37 || key == 65) {
       leftArrow = false;
-    } else if (key == 39) {
+    } else if (key == 39 || key == 68) {
       rightArrow = false;
-    } else if (key == 38) {
+    } else if (key == 38 || key == 87) {
       upArrow = false;
     }
   }
